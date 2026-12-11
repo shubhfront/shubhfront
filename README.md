@@ -98,21 +98,7 @@ Creative front-end and interface design experiments.
 
 ---
 
-## 📈 GitHub Stats
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=shubhfront&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhfront&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
-<br />
-<br />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=shubhfront&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
----
 
 ## 🎯 Current Focus
 
